@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+.layout-grid {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+header {
+  background-color: #000000;
+}
+
+h1 {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 100;
+  color: #e2e2e2;
+  transition: color 1.5s;
+
+}
+
+
+h1 span {
+  text-transform: uppercase;
+  color: #ffffff;
+  font-style: italic;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 300px;
+  height: 50px;
+
+}
+
+a {
+  color: #e2e2e2;
+
+  width: 60px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  text-decoration: none;
+  font-family: Verdana;
+  background-color: transparent;
+  font-weight: 100;
+  transition: background-color 0.5s;
+  background-color: #000000;
+}
+
+a:hover {
+  background-color: #727272;
+  background-color: greenyellow;
+}
+
+h1:hover {
+
+  color: greenyellow;
+
+}
+
+/****************** MAIN ******************/
+main {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #e2e2e2;
+}
+
+
+main section.cores-harmonia,
+main section.acoes-laterias {
+  width: 90px;
+  height: 50px;
+}
+
+
+.main-flex {
+ 
+  display: flex;
+  flex-direction: row;
+  /*Eixo*/
+  justify-content: space-between;
+  /*alinha no eixo*/
+  align-items: flex-start;
+  /* alinha no contrario do eixo- linha*/
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+main section.cores-harmonia {
+  width: 80%;
+  height: 550px;
+  background-color: white;
+}
+
+main section.cores-harmonia #img-lapis {
+width: 100%;
+
+}
+
+main section.cores-harmonia h2,
+main section.cores-harmonia p {
+margin-top: 20px;
+margin-left: 30px;
+margin-right:30px ;
+
+}
+#ultimo-paragrafo {
+
+  margin-bottom: 30px;
+}
+
+  
+
+main aside.acoes-laterais {
+  width: 15%;
+  height: 575px;
+  background-color: white;
+}
+
+footer {
+  height: 50px;
+  align-items: center;
+  background-color: black;
+  color: #e2e2e2;
+}
+
+/****************** FOOTER ******************/
